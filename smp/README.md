@@ -1,3 +1,0 @@
-# LowFrame SMP
-
-Run `npm install` and `npm run dev`, or deploy as a standard Next.js application.
