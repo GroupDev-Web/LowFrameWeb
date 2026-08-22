@@ -4,13 +4,13 @@ Official LowFrame website collection.
 
 ## Sites
 
-- `main/` — LowFrame page selector.
+- Repository root — main LowFrame page selector.
 - `smp/` — LowFrame SMP and SMP-only announcements.
 - `anarchy/` — LowFrame Anarchy and Anarchy-only announcements.
 - `arena-pvp/` — LowFrame Arena PvP and Arena-only announcements.
-- `news/` — Category-based LowFrame News and the owner-protected announcement admin.
+- `news/` — category-based LowFrame News and owner-protected announcement admin.
 
-Each site is a standalone Vinext/Cloudflare Worker application. The News site owns announcement storage; the game-mode sites consume its public, read-only feed and filter announcements by category.
+The main website lives at the repository root. Each game-mode site consumes the public News API and filters announcements by its own category.
 
 ## Server join methods
 
